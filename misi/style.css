@@ -1,0 +1,216 @@
+/* خلفية داكنة */
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+/* الحاوية الأساسية */
+.container {
+    width: 350px;
+}
+
+/* صندوق تسجيل الدخول */
+.login-box {
+    background: #121212;
+    border: 1px solid #262626;
+    padding: 40px 35px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* شعار إنستغرام النصّي */
+.logo {
+    font-family: 'Billabong', cursive;
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+/* حقول الإدخال */
+.login-form input {
+    width: 100%;
+    background: #121212;
+    border: 1px solid #262626;
+    padding: 12px;
+    margin-bottom: 10px;
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* زر تسجيل الدخول */
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background: #3897f0;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* الفاصل */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+.divider span {
+    flex: 1;
+    height: 1px;
+    background: #262626;
+}
+
+/* تسجيل الدخول عبر فيسبوك */
+.fb-login {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+.fb-login a {
+    color: #3897f0;
+    font-size: 14px;
+}
+
+/* نسيان كلمة المرور */
+.forgot {
+    color: #3897f0;
+    font-size: 13px;
+}
+
+/* صندوق إنشاء حساب */
+.signup-box {
+    background: #121212;
+    border: 1px solid #262626;
+    padding: 20px;
+    text-align: center;
+    margin-top: 12px;
+    border-radius: 4px;
+}
+.signup-box a {
+    color: #3897f0;
+    font-weight: bold;
+}
+
+/* تحميل التطبيق */
+.apps {
+    text-align: center;
+    margin-top: 25px;
+}
+.store-btns img {
+    width: 140px;
+    margin: 5px;
+}
+/* خلفية داكنة */
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+/* الحاوية الأساسية */
+.container {
+    width: 350px;
+}
+
+/* صندوق تسجيل الدخول */
+.login-box {
+    background: #121212;
+    border: 1px solid #262626;
+    padding: 40px 35px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+/* شعار إنستغرام النصّي */
+.logo {
+    font-family: 'Billabong', cursive;
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+/* حقول الإدخال */
+.login-form input {
+    width: 100%;
+    background: #121212;
+    border: 1px solid #262626;
+    padding: 12px;
+    margin-bottom: 10px;
+    color: white;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* زر تسجيل الدخول */
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background: #3897f0;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* الفاصل */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+.divider span {
+    flex: 1;
+    height: 1px;
+    background: #262626;
+}
+
+/* تسجيل الدخول عبر فيسبوك */
+.fb-login {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+.fb-login a {
+    color: #3897f0;
+    font-size: 14px;
+}
+
+/* نسيان كلمة المرور */
+.forgot {
+    color: #3897f0;
+    font-size: 13px;
+}
+
+/* صندوق إنشاء حساب */
+.signup-box {
+    background: #121212;
+    border: 1px solid #262626;
+    padding: 20px;
+    text-align: center;
+    margin-top: 12px;
+    border-radius: 4px;
+}
+.signup-box a {
+    color: #3897f0;
+    font-weight: bold;
+}
+
+/* تحميل التطبيق */
+.apps {
+    text-align: center;
+    margin-top: 25px;
+}
+.store-btns img {
+    width: 140px;
+    margin: 5px;
+}
